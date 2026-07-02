@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>SplitKaro - Flatmates Group</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary-fixed-dim": "#c1c4e9",
+                        "on-tertiary-container": "#d7d8ff",
+                        "surface-container-highest": "#e1e2e5",
+                        "inverse-on-surface": "#f0f1f4",
+                        "surface-container": "#edeef1",
+                        "on-tertiary-fixed": "#000767",
+                        "on-surface-variant": "#464555",
+                        "on-primary-container": "#dad7ff",
+                        "inverse-primary": "#c3c0ff",
+                        "surface-variant": "#e1e2e5",
+                        "inverse-surface": "#2e3133",
+                        "tertiary-container": "#4a55be",
+                        "secondary": "#595c7c",
+                        "primary-container": "#4f46e5",
+                        "on-tertiary": "#ffffff",
+                        "primary-fixed-dim": "#c3c0ff",
+                        "on-surface": "#191c1e",
+                        "on-secondary-container": "#5b5f7e",
+                        "on-primary": "#ffffff",
+                        "outline": "#777587",
+                        "secondary-fixed": "#dfe0ff",
+                        "on-error-container": "#93000a",
+                        "secondary-container": "#d8daff",
+                        "on-primary-fixed": "#0f0069",
+                        "on-error": "#ffffff",
+                        "primary": "#3525cd",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "on-background": "#191c1e",
+                        "on-secondary-fixed-variant": "#414563",
+                        "surface-bright": "#f8f9fc",
+                        "on-secondary-fixed": "#151935",
+                        "tertiary-fixed-dim": "#bdc2ff",
+                        "surface-container-low": "#f2f3f6",
+                        "primary-fixed": "#e2dfff",
+                        "surface-tint": "#4d44e3",
+                        "tertiary": "#313ba4",
+                        "surface-container-high": "#e7e8eb",
+                        "tertiary-fixed": "#e0e0ff",
+                        "surface": "#f8f9fc",
+                        "error-container": "#ffdad6",
+                        "error": "#ba1a1a",
+                        "on-tertiary-fixed-variant": "#2f3aa3",
+                        "on-primary-fixed-variant": "#3323cc",
+                        "surface-dim": "#d9dadd",
+                        "outline-variant": "#c7c4d8",
+                        "background": "#f8f9fc"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Inter"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background font-body text-on-background antialiased pb-32">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md shadow-[0_8px_32px_rgba(27,31,59,0.12)]">
+<div class="flex items-center justify-between px-6 h-16 w-full">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl overflow-hidden">
+<img alt="User profile" class="w-full h-full object-cover" data-alt="Modern close-up portrait of a young male professional with friendly expression, soft studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBk0QjtlwzAiT_iCMNLkuJrvlnHNYqLKHbfP0w2lcDw4KHL7aGvbUjDi9x-buf9Msdh9lXNrWfbomgDQRZFWgpPsK-tXZAY4Rd6v1E7BTK-UEoCVZWnsSoZWsxJkQXsQ63RwyvT98nZ55he9edUuZz5O-pgM-tFRnmyC8n2kFHlxRLVZeCXMynSIK-7XByNKwm9J7BHacP6rGVkGzcFo98nfZ2RvSrKoH373Pl8xvnIrsPktjs5SQUm04jFpsBDvbBaXiu401fzafI"/>
+</div>
+<h1 class="font-headline font-bold text-2xl tracking-tight text-slate-900">Flatmates</h1>
+</div>
+<div class="flex items-center gap-2">
+<button class="w-10 h-10 flex items-center justify-center text-slate-500 hover:opacity-80 transition-opacity active:scale-95">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+</button>
+<button class="w-10 h-10 flex items-center justify-center text-slate-500 hover:opacity-80 transition-opacity active:scale-95">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+</div>
+</div>
+</header>
+<main class="mt-20 px-6">
+<!-- Group Members Scrollable Row -->
+<section class="mb-8">
+<div class="flex gap-6 overflow-x-auto hide-scrollbar py-2">
+<!-- Member 1 -->
+<div class="flex flex-col items-center shrink-0">
+<div class="w-[40px] h-[40px] rounded-[16px] overflow-hidden border-2 border-white shadow-sm">
+<img alt="Aman" class="w-full h-full object-cover" data-alt="Young man with glasses smiling, bright airy indoor setting with natural light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCI0pJu60YFLfneDSKqTSj9bZjY6zbFno_Em_Jk7xcssMDBMwZLRY1xyVVCQ6XIxrWlsrvbt_ZKoe1mDB1YHSA7fz4d-NoI_f-v6atfOmZ-CqLH7iftdokTAeeqyryaWA5awM2xsiXmaCnBWjwgvw-pDYg5HwhHM1j46KRM77HblIv83wV9EDunCZ7jn-AVBT4qPsbGTuHMnJ9VLhVcGXup9sJoSsbH-HL3Pp5GVWm8gTKRplzZRyxquGUU1-Mtmkbx6dX-XHrDHlg"/>
+</div>
+<span class="text-[11px] mt-2 font-medium text-secondary">Aman</span>
+</div>
+<!-- Member 2 -->
+<div class="flex flex-col items-center shrink-0">
+<div class="w-[40px] h-[40px] rounded-[16px] overflow-hidden border-2 border-white shadow-sm">
+<img alt="Riya" class="w-full h-full object-cover" data-alt="Confident woman with dark hair, warm golden hour lighting outdoor park" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD6hVpwMPXK4-v_s3lWfduK7hqVx5EF7QPZcxMGWjKRW6o5uv6yXGRdqr5Ou6tCwOCUch6qUxKCFBxSs_wv2ZvFRfwnNawxm-ujrzNGudJdvoH8Tu6gPWrKSyAxaNHBs2Wn2oU9CCQJXgJGjg40vyaAvcCeBh_itDWHvp7dmA8qlP0WSgUCWBHt9deGUFrm_XZx3M4BSNcukHYaqygIXmzETmAYLm3C0tkwX2L79trWjBSRVkPWorgdos-5bZ1y77zFG90uyNzqqLk"/>
+</div>
+<span class="text-[11px] mt-2 font-medium text-secondary">Riya</span>
+</div>
+<!-- Member 3 -->
+<div class="flex flex-col items-center shrink-0">
+<div class="w-[40px] h-[40px] rounded-[16px] overflow-hidden border-2 border-white shadow-sm">
+<img alt="Vikram" class="w-full h-full object-cover" data-alt="Smiling person with minimalist aesthetic, soft diffused lighting in a clean apartment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBdFgFw9FqRvveO2VJpvmwReVuRIXqVPAjVnCd5Py3Ce2InKeGDO1ibCcAIyh9H1NK-7KXO6oNePYdNDOw0VDeKNzsOCGJlRBvo9wLYCiDibc58ypU6x2ok7Vp-DNL_WwxpymGL_DXa1GzWK9uWF_oE0mU4LB4dZ_3VdcpESML_5ABOMG2rP56xLOqsiakXl9P_xzC8beH9ZBPR299Hk7yGJvnIqXLVp0tQFrTRpohqZGfPPf6-nHnjpc8By03yH9EAGIW8-htgnKk"/>
+</div>
+<span class="text-[11px] mt-2 font-medium text-secondary">Vikram</span>
+</div>
+<!-- Member 4 -->
+<div class="flex flex-col items-center shrink-0">
+<div class="w-[40px] h-[40px] rounded-[16px] overflow-hidden border-2 border-white shadow-sm">
+<img alt="Sneha" class="w-full h-full object-cover" data-alt="Professional woman looking directly at camera, soft focus office background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDpXl9y06mysDbOQq-YPhqSRuWnKPCalZbTb1f07kOLbhHLRUTVzhcxH07xixJ9fOcGtyvZfL-wAQ4s-2W9auREYVzwobA_reoDHA3YW4-pBHPVhdWdyVMrFuVbfWql8kKv__TfLVuDa-Byo25nTiM6CVSsUcDcMSyNmIDItKk29ooJJ77MWZglGbad0Zo6LvjDipHJ36JeQdNl_6Sj_b6v4VSx9vROTrr6Lt8l0YSigbOZ6YuJ_u66CDBOWhWzdJdj7F67ezxnyR4"/>
+</div>
+<span class="text-[11px] mt-2 font-medium text-secondary">Sneha</span>
+</div>
+<!-- Add New Member Button -->
+<div class="flex flex-col items-center shrink-0">
+<button class="w-[40px] h-[40px] rounded-[16px] border-1.5 border-dashed border-outline-variant flex items-center justify-center bg-surface-container-low text-secondary active:scale-95 transition-transform">
+<span class="material-symbols-outlined" data-icon="add">add</span>
+</button>
+<span class="text-[11px] mt-2 font-medium text-secondary">Invite</span>
+</div>
+</div>
+</section>
+<!-- Main Action Buttons -->
+<div class="flex gap-4 mb-8">
+<button class="flex-1 bg-primary-container h-12 rounded-xl flex items-center justify-center gap-2 text-on-primary font-semibold tracking-tight active:scale-95 transition-all shadow-lg shadow-primary/20">
+<span class="material-symbols-outlined text-[20px]" data-icon="add_circle">add_circle</span>
+                Submit Expense
+            </button>
+<button class="flex-1 border-1.5 border-primary h-12 rounded-xl flex items-center justify-center gap-2 text-primary font-semibold tracking-tight active:scale-95 transition-all bg-white">
+<span class="material-symbols-outlined text-[20px]" data-icon="account_balance_wallet">account_balance_wallet</span>
+                Dues
+            </button>
+</div>
+<!-- Expense Feed Header -->
+<div class="flex items-center justify-between mb-6">
+<h2 class="text-lg font-bold text-slate-900 tracking-tight">Recent Activity</h2>
+<button class="text-primary text-sm font-semibold">Filter</button>
+</div>
+<!-- Vertical Expense Feed -->
+<div class="flex flex-col gap-2">
+<!-- Expense Item 1 -->
+<div class="bg-surface-container-lowest p-4 rounded-2xl flex items-center justify-between group">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 bg-indigo-50 rounded-xl flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="shopping_basket">shopping_basket</span>
+</div>
+<div>
+<p class="text-sm text-secondary leading-tight"><span class="font-bold text-slate-900">Aman</span> paid <span class="font-bold text-slate-900">₹800</span></p>
+<h3 class="text-[15px] font-semibold text-slate-900 mt-0.5">Weekly Groceries</h3>
+<p class="text-[11px] text-slate-400 mt-1 uppercase tracking-wider font-medium">Today, 2:30 PM</p>
+</div>
+</div>
+<div class="flex flex-col items-end gap-2">
+<div class="w-8 h-8 rounded-lg overflow-hidden border border-surface-container-high">
+<img alt="Receipt thumbnail" class="w-full h-full object-cover" data-alt="Close-up of a store receipt with printed items and prices on thermal paper" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBnwsMcQzw8bj2yhGhi66cLyQmYcl0P-yUsqkCYpYa0OrmOneeNDWQgYSY4iY3QfxUOOU-YnMGOuhYnYDIOsnjPRLsv5KgCl1w0W-IBk7hPiXGrt1l3g2MOm9Aq32f6ES0Or4MNsRIHh_Ec5V9i-JmZmJ6rpMbmSj167gp_22Ypo-x5dkg-CfcFDNN9USqLP0SFYSIzuLZtCaKdcUZDqMfRx92NLWgE0MQgBXDHMIUd6dTSexKkty6S4ARrnLspJdbJblfqjxcYFjQ"/>
+</div>
+<span class="text-[13px] font-bold text-primary">₹200 share</span>
+</div>
+</div>
+<!-- Expense Item 2 -->
+<div class="bg-surface-container-low p-4 rounded-2xl flex items-center justify-between">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 bg-white rounded-xl flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="electric_bolt">electric_bolt</span>
+</div>
+<div>
+<p class="text-sm text-secondary leading-tight"><span class="font-bold text-slate-900">Vikram</span> paid <span class="font-bold text-slate-900">₹4,250</span></p>
+<h3 class="text-[15px] font-semibold text-slate-900 mt-0.5">Electricity Bill</h3>
+<p class="text-[11px] text-slate-400 mt-1 uppercase tracking-wider font-medium">Yesterday</p>
+</div>
+</div>
+<div class="flex flex-col items-end gap-2">
+<div class="w-8 h-8 rounded-lg overflow-hidden border border-surface-container-high">
+<img alt="Bill thumbnail" class="w-full h-full object-cover" data-alt="Abstract shot of an electronic bill on a digital screen with financial graphs" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAmeFQ09j6DQApbrTT0vqKbk6Q-HdnhHVocs6gTvEIXEzEYVKmoTHCHWUECMu7FicadDgiDSBmyiVrZAIb_BCWTgpruNFlZGYbiVmcJit6axiDaDx98QC3uPymVoRhjDBlL4zZM6FSzDbBK2KxNhiYWA8BNDikrZ2W9eC75i_QgCR_F1p1Rx0yZjKnwfjNQJ8e7pO4bq9Gbp3BG63JgreX5pXQD-xl1AYWtUEVVOwhmNaQ7D-Iz5N6w__QVvaUXDePhBDTcqVpwdBE"/>
+</div>
+<span class="text-[13px] font-bold text-primary">₹1,062 share</span>
+</div>
+</div>
+<!-- Expense Item 3 -->
+<div class="bg-surface-container-lowest p-4 rounded-2xl flex items-center justify-between">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 bg-indigo-50 rounded-xl flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="restaurant">restaurant</span>
+</div>
+<div>
+<p class="text-sm text-secondary leading-tight"><span class="font-bold text-slate-900">Riya</span> paid <span class="font-bold text-slate-900">₹1,200</span></p>
+<h3 class="text-[15px] font-semibold text-slate-900 mt-0.5">Pizza Night</h3>
+<p class="text-[11px] text-slate-400 mt-1 uppercase tracking-wider font-medium">2 days ago</p>
+</div>
+</div>
+<div class="flex flex-col items-end gap-2">
+<div class="w-8 h-8 rounded-lg overflow-hidden border border-surface-container-high">
+<img alt="Pizza thumbnail" class="w-full h-full object-cover" data-alt="Delicious close-up of a pepperoni pizza in a cardboard box" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBSecBACLm1P5u1QW92Qpwjf2QMXgHl-a-jelUT1y2XlmkXup-pSuwwX185phInjMEt_5eHTXfa_VMLBCeLXMLyerk_zhY1aSFDyzOQ7cSEISzTzXi5vvouBlEl-Zhc_UHB8qEkoqluMKkOTVxbFanhz7fk6pB2alN3zv_P058mx4NqyH1rkWGsf3a18pIz99W81G83-GYfhtIiowBIXFzUDFKZoXksnISpvp5QYefDPAZ7pSssqPOlv9_4tB-YTZ8hegWKmUYC6cI"/>
+</div>
+<span class="text-[13px] font-bold text-primary">₹300 share</span>
+</div>
+</div>
+<!-- Expense Item 4 -->
+<div class="bg-surface-container-low p-4 rounded-2xl flex items-center justify-between">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 bg-white rounded-xl flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="cleaning_services">cleaning_services</span>
+</div>
+<div>
+<p class="text-sm text-secondary leading-tight"><span class="font-bold text-slate-900">Sneha</span> paid <span class="font-bold text-slate-900">₹600</span></p>
+<h3 class="text-[15px] font-semibold text-slate-900 mt-0.5">House Cleaning Supplies</h3>
+<p class="text-[11px] text-slate-400 mt-1 uppercase tracking-wider font-medium">5 days ago</p>
+</div>
+</div>
+<div class="flex flex-col items-end gap-2">
+<div class="w-8 h-8 rounded-lg overflow-hidden border border-surface-container-high bg-white flex items-center justify-center">
+<span class="material-symbols-outlined text-slate-300 text-sm" data-icon="image_not_supported">image_not_supported</span>
+</div>
+<span class="text-[13px] font-bold text-primary">₹150 share</span>
+</div>
+</div>
+</div>
+<!-- Statistics Asymmetric Card -->
+<div class="mt-8 bg-slate-900 rounded-[24px] p-6 text-white overflow-hidden relative">
+<div class="relative z-10">
+<p class="text-[11px] uppercase tracking-widest font-bold text-slate-400 mb-1">Group Balance</p>
+<div class="flex items-baseline gap-1">
+<span class="text-slate-400 text-xl font-medium">₹</span>
+<h3 class="text-4xl font-black tracking-tight">12,450</h3>
+</div>
+<div class="mt-4 flex gap-4">
+<div class="flex flex-col">
+<span class="text-[10px] text-slate-400 uppercase font-bold">You Owe</span>
+<span class="text-red-400 font-bold">₹1,512</span>
+</div>
+<div class="w-[1px] h-8 bg-slate-800"></div>
+<div class="flex flex-col">
+<span class="text-[10px] text-slate-400 uppercase font-bold">You are Owed</span>
+<span class="text-indigo-400 font-bold">₹0</span>
+</div>
+</div>
+</div>
+<!-- Progress Scribble (Hand-crafted indie element) -->
+<div class="absolute -right-4 -bottom-4 w-32 h-32 opacity-20 pointer-events-none">
+<svg class="w-full h-full text-indigo-400" viewbox="0 0 100 100">
+<circle cx="50" cy="50" fill="none" r="40" stroke="currentColor" stroke-dasharray="251.2" stroke-dashoffset="60" stroke-width="1.5"></circle>
+</svg>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 bg-white/70 dark:bg-slate-900/70 backdrop-blur-xl shadow-[0_-8px_32px_rgba(27,31,59,0.08)] rounded-t-3xl pb-6 pt-3 px-4 flex justify-around items-center">
+<a class="flex flex-col items-center justify-center text-slate-400 px-5 py-2 hover:text-indigo-500 transition-transform active:scale-90" href="#">
+<span class="material-symbols-outlined" data-icon="home_app_logo">home_app_logo</span>
+<span class="font-['Inter'] font-medium text-[12px] mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-indigo-50 text-indigo-700 rounded-2xl px-5 py-2 transition-transform active:scale-90" href="#">
+<span class="material-symbols-outlined" data-icon="receipt_long" style="font-variation-settings: 'FILL' 1;">receipt_long</span>
+<span class="font-['Inter'] font-medium text-[12px] mt-1">Activity</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 px-5 py-2 hover:text-indigo-500 transition-transform active:scale-90" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-['Inter'] font-medium text-[12px] mt-1">Profile</span>
+</a>
+</nav>
+</body></html>

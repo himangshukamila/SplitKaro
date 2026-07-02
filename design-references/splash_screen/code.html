@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>SplitKaro - Splash</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface": "#f8f9fc",
+                    "surface-variant": "#e1e2e5",
+                    "surface-dim": "#d9dadd",
+                    "error-container": "#ffdad6",
+                    "on-error": "#ffffff",
+                    "surface-container-high": "#e7e8eb",
+                    "primary-fixed": "#e2dfff",
+                    "primary-container": "#4f46e5",
+                    "on-background": "#191c1e",
+                    "on-surface": "#191c1e",
+                    "error": "#ba1a1a",
+                    "secondary-fixed": "#dfe0ff",
+                    "surface-container": "#edeef1",
+                    "background": "#f8f9fc",
+                    "surface-bright": "#f8f9fc",
+                    "on-primary-container": "#dad7ff",
+                    "surface-container-highest": "#e1e2e5",
+                    "outline": "#777587",
+                    "tertiary": "#313ba4",
+                    "primary-fixed-dim": "#c3c0ff",
+                    "on-primary-fixed-variant": "#3323cc",
+                    "on-error-container": "#93000a",
+                    "on-secondary-container": "#5b5f7e",
+                    "tertiary-fixed-dim": "#bdc2ff",
+                    "secondary-container": "#d8daff",
+                    "surface-container-low": "#f2f3f6",
+                    "surface-container-lowest": "#ffffff",
+                    "tertiary-fixed": "#e0e0ff",
+                    "on-primary-fixed": "#0f0069",
+                    "on-tertiary-fixed-variant": "#2f3aa3",
+                    "on-tertiary": "#ffffff",
+                    "primary": "#3525cd",
+                    "inverse-on-surface": "#f0f1f4",
+                    "on-secondary-fixed-variant": "#414563",
+                    "secondary-fixed-dim": "#c1c4e9",
+                    "on-secondary-fixed": "#151935",
+                    "secondary": "#595c7c",
+                    "inverse-primary": "#c3c0ff",
+                    "on-surface-variant": "#464555",
+                    "on-tertiary-fixed": "#000767",
+                    "tertiary-container": "#4a55be",
+                    "surface-tint": "#4d44e3",
+                    "on-tertiary-container": "#d7d8ff",
+                    "on-secondary": "#ffffff",
+                    "on-primary": "#ffffff",
+                    "outline-variant": "#c7c4d8",
+                    "inverse-surface": "#2e3133"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Inter"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8f9fc;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 48;
+        }
+        /* Logo Custom Shape: Rupee split in half vibe */
+        .logo-container {
+            position: relative;
+            width: 80px;
+            height: 80px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .logo-half-left {
+            width: 38px;
+            height: 76px;
+            background-color: #4f46e5;
+            border-top-left-radius: 40px;
+            border-bottom-left-radius: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+            margin-right: 2px;
+            overflow: hidden;
+        }
+        .logo-half-right {
+            width: 38px;
+            height: 76px;
+            background-color: #4f46e5;
+            border-top-right-radius: 40px;
+            border-bottom-right-radius: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: flex-start;
+            margin-left: 2px;
+            overflow: hidden;
+        }
+        .rupee-text {
+            color: #ffffff;
+            font-weight: 800;
+            font-size: 3rem;
+            line-height: 1;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen flex items-center justify-center">
+<main class="flex flex-col items-center justify-center text-center p-6 max-w-md w-full">
+<!-- Logo Section: Asymmetrical/Hand-drawn Vibe Coin Split -->
+<div class="mb-8 relative">
+<div class="logo-container">
+<!-- Half-coin Left -->
+<div class="logo-half-left shadow-[0_8px_16px_-4px_rgba(79,70,229,0.2)]">
+<span class="rupee-text translate-x-1/2">₹</span>
+</div>
+<!-- Half-coin Right -->
+<div class="logo-half-right shadow-[0_8px_16px_-4px_rgba(79,70,229,0.2)]">
+<span class="rupee-text -translate-x-1/2">₹</span>
+</div>
+</div>
+<!-- Hand-drawn Scribble Accent (Indie Aesthetic) -->
+<svg class="absolute -bottom-4 -right-6 w-12 h-12 text-primary/20" fill="none" stroke="currentColor" stroke-width="1.5" viewbox="0 0 24 24">
+<path d="M4 12c2-1 4-1 6 0s4 2 6 2 4-1 6-2" stroke-linecap="round"></path>
+<path d="M6 16c2-1 4-1 6 0s4 2 6 2" stroke-linecap="round"></path>
+</svg>
+</div>
+<!-- Identity Section -->
+<div class="space-y-3">
+<h1 class="text-[28px] font-extrabold text-[#1B1F3B] -tracking-[0.03em] leading-tight font-headline">
+                SplitKaro
+            </h1>
+<p class="text-[14px] text-[#6B7280] font-medium font-body leading-relaxed max-w-[200px] mx-auto opacity-90">
+                split expenses, not friendships
+            </p>
+</div>
+<!-- Decorative Loading Indicator (Minimal Indie Style) -->
+<div class="mt-24">
+<div class="flex items-center gap-1.5">
+<div class="w-1.5 h-1.5 rounded-full bg-primary/20"></div>
+<div class="w-1.5 h-1.5 rounded-full bg-primary/40"></div>
+<div class="w-1.5 h-1.5 rounded-full bg-primary/20"></div>
+</div>
+</div>
+</main>
+<!-- Visual Texture Layers -->
+<div class="fixed inset-0 pointer-events-none z-[-1] overflow-hidden">
+<!-- Surface Container High soft bloom -->
+<div class="absolute top-[-10%] right-[-10%] w-[40%] h-[40%] bg-surface-container-high rounded-full blur-[100px] opacity-40"></div>
+<div class="absolute bottom-[-10%] left-[-10%] w-[40%] h-[40%] bg-primary-fixed-dim rounded-full blur-[120px] opacity-30"></div>
+</div>
+</body></html>

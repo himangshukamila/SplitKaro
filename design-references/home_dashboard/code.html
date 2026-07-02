@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>SplitKaro - Home Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary-fixed-dim": "#c1c4e9",
+                    "on-tertiary-container": "#d7d8ff",
+                    "surface-container-highest": "#e1e2e5",
+                    "inverse-on-surface": "#f0f1f4",
+                    "surface-container": "#edeef1",
+                    "on-tertiary-fixed": "#000767",
+                    "on-surface-variant": "#464555",
+                    "on-primary-container": "#dad7ff",
+                    "inverse-primary": "#c3c0ff",
+                    "surface-variant": "#e1e2e5",
+                    "inverse-surface": "#2e3133",
+                    "tertiary-container": "#4a55be",
+                    "secondary": "#595c7c",
+                    "primary-container": "#4f46e5",
+                    "on-tertiary": "#ffffff",
+                    "primary-fixed-dim": "#c3c0ff",
+                    "on-surface": "#191c1e",
+                    "on-secondary-container": "#5b5f7e",
+                    "on-primary": "#ffffff",
+                    "outline": "#777587",
+                    "secondary-fixed": "#dfe0ff",
+                    "on-error-container": "#93000a",
+                    "secondary-fixed-variant": "#414563",
+                    "on-primary-fixed": "#0f0069",
+                    "on-error": "#ffffff",
+                    "primary": "#3525cd",
+                    "surface-container-lowest": "#ffffff",
+                    "on-secondary": "#ffffff",
+                    "on-background": "#191c1e",
+                    "on-secondary-fixed-variant": "#414563",
+                    "surface-bright": "#f8f9fc",
+                    "on-secondary-fixed": "#151935",
+                    "tertiary-fixed-dim": "#bdc2ff",
+                    "surface-container-low": "#f2f3f6",
+                    "primary-fixed": "#e2dfff",
+                    "surface-tint": "#4d44e3",
+                    "tertiary": "#313ba4",
+                    "surface-container-high": "#e7e8eb",
+                    "tertiary-fixed": "#e0e0ff",
+                    "surface": "#f8f9fc",
+                    "error-container": "#ffdad6",
+                    "error": "#ba1a1a",
+                    "on-tertiary-fixed-variant": "#2f3aa3",
+                    "on-primary-fixed-variant": "#3323cc",
+                    "surface-dim": "#d9dadd",
+                    "outline-variant": "#c7c4d8",
+                    "background": "#f8f9fc"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Inter"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .squircle {
+            border-radius: 16px;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background font-body text-on-background min-h-screen pb-32">
+<!-- Top Navigation Shell -->
+<nav class="fixed top-0 w-full z-50 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md shadow-[0_8px_32px_rgba(27,31,59,0.12)]">
+<div class="flex items-center justify-between px-6 h-16 w-full">
+<div class="flex items-center gap-3">
+<img alt="User Profile" class="w-10 h-10 squircle object-cover" data-alt="Close up portrait of a smiling young man with dark hair in a bright studio setting with soft lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBl_L9hQEIz2uHIAI5KlIhHIE-HqXYda3sHEJllDaZECNkvDmCR435OKy-FH4u-MwgSaKoAnqhJ8WOIvrR4JgLD8sjcmYamyunQwpb67Fvsvb_DcvMjMUc53FmozyWI_tO8AtcbH_yTb5iOWASpYYAqV6AuNtQ56wlRbWHJqZVyYWb6nvXEkY1y4RKHECwz4iUn6x80-zC67G4QD-MRngQkrCOxIUT7R40I9b8o47Rs4fsMsy_zpzdGoKR-BH41HDuuM0F3hlwXxMs"/>
+<div class="flex flex-col">
+<span class="text-on-surface-variant text-[12px] font-medium leading-tight">Hey, Rahul 👋</span>
+<span class="font-headline font-black text-slate-900 dark:text-white tracking-tighter text-lg leading-tight">SplitKaro</span>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 rounded-full hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined text-indigo-600 dark:text-indigo-400" data-icon="notifications">notifications</span>
+</button>
+</div>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="pt-24 px-6 max-w-2xl mx-auto">
+<!-- Summary Strip -->
+<div class="flex gap-3 mb-10 overflow-x-auto pb-2 no-scrollbar">
+<div class="flex items-center gap-3 px-5 py-3.5 bg-error-container/30 rounded-2xl border border-error/10 flex-1 min-w-fit">
+<span class="material-symbols-outlined text-error" data-icon="trending_down">trending_down</span>
+<div class="flex flex-col">
+<span class="text-[11px] font-semibold text-error/70 uppercase tracking-wider">You owe</span>
+<span class="font-headline font-bold text-lg text-error leading-none">₹1,200</span>
+</div>
+</div>
+<div class="flex items-center gap-3 px-5 py-3.5 bg-indigo-50 dark:bg-indigo-900/20 rounded-2xl border border-indigo-100 flex-1 min-w-fit">
+<span class="material-symbols-outlined text-primary" data-icon="trending_up">trending_up</span>
+<div class="flex flex-col">
+<span class="text-[11px] font-semibold text-primary/70 uppercase tracking-wider">You are owed</span>
+<span class="font-headline font-bold text-lg text-primary leading-none">₹3,450</span>
+</div>
+</div>
+</div>
+<!-- Section: Groups -->
+<div class="mb-8">
+<div class="flex items-center justify-between mb-6">
+<h2 class="font-headline font-extrabold text-2xl tracking-tight text-slate-900">Your Groups</h2>
+<button class="text-primary font-semibold text-sm hover:underline transition-all">View all</button>
+</div>
+<div class="space-y-4">
+<!-- Group Card 1 -->
+<div class="bg-surface-container-lowest squircle p-5 flex items-start justify-between shadow-sm hover:shadow-md transition-shadow group cursor-pointer">
+<div class="flex flex-col gap-4">
+<div>
+<h3 class="font-headline font-bold text-lg text-slate-900 mb-1">Flatmates</h3>
+<div class="flex items-center -space-x-2">
+<img class="w-8 h-8 rounded-full border-2 border-white object-cover" data-alt="portrait of young professional woman smiling warmly" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB9omPp-bUnk5hysqWt87-yY5Oaf5zXsHdCAGgojjQNUXxIzXWUJgTtus5mbjO6XXVw3VmFw2gK7v8oah7N4zXgYALugUVJYT2IlXtsK5grlsYFJBu1_pQduxrYm8l3CtWnrTgXX6CJCi_t1penOvKsDnhsvFZIyQ9CvJu3kcQN2ZqO9jmZcvPjK2APK5m1WmsZTENjPg0CgUxm3raRoYue4Szsg9G3DVzCJoXPqTD96NMa67RiQ5aZadG7IcsOlApLmGZpNOSXYGY"/>
+<img class="w-8 h-8 rounded-full border-2 border-white object-cover" data-alt="smiling man in casual shirt portrait" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC-QGYBNL5N08GwNa2RVmYBFRBmnhjrR0Qi1yWQKMNKuQNjSJG9E-Lom4iEH57j93xPj7lu8sgqOzKrPihoKgJywhLBXqk_z-nzTOtw1_lcJOD8OTWIeJjuRvLCwmLibHg1VF77kkrR2J-FR8IztP1ym68xmMZVtj3GDVJ3CqTT9kdBpJfh1bhPV49xX_-76OButEk4e6lHC0caybKRKFxxt4Z7fcsXMUQT9NmzrNWx622cuE8o8fvD9sr3GJeUEQIs54N12oFeETA"/>
+<img class="w-8 h-8 rounded-full border-2 border-white object-cover" data-alt="portrait of a young girl with bright expression" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAguylyF-igL31LlUIwerP6yvIyQvMtHPxPIrylVTbZ8WznkQrbgKzag-Rf8Ff4UyS5gSYbHwYIYYPsLUT8mPnlj6bKl41q3bG4Aj1pauDs7lzqx-QJdTd0j4BCUgqKnvtPTk0AltE-Ra48Wryq2l6maByYEUP1mj99OImL2SMisrrPknda5_t-jL5kGZKWjqcI9qSUMOa6q-wxe1cXqlQwHb6VkiD5zD_OKw-zke1tWZ4sZHy8AXuJdq0tWH4G8VdHV3fVDnI1dqQ"/>
+<div class="w-8 h-8 rounded-full border-2 border-white bg-surface-container-high flex items-center justify-center text-[10px] font-bold text-slate-600">+2</div>
+</div>
+</div>
+<div class="flex items-center gap-2 px-3 py-1 bg-surface-container-low rounded-full w-fit">
+<span class="material-symbols-outlined text-[16px]" data-icon="history">history</span>
+<span class="text-[11px] font-medium text-on-surface-variant">Last activity 2h ago</span>
+</div>
+</div>
+<div class="text-right flex flex-col items-end">
+<span class="text-[11px] font-bold text-slate-400 uppercase tracking-widest mb-1">Owed to you</span>
+<span class="font-headline font-black text-2xl text-emerald-600 tracking-tight">₹500</span>
+<span class="material-symbols-outlined text-slate-300 mt-2 group-hover:translate-x-1 transition-transform" data-icon="chevron_right">chevron_right</span>
+</div>
+</div>
+<!-- Group Card 2 -->
+<div class="bg-surface-container-lowest squircle p-5 flex items-start justify-between shadow-sm hover:shadow-md transition-shadow group cursor-pointer">
+<div class="flex flex-col gap-4">
+<div>
+<h3 class="font-headline font-bold text-lg text-slate-900 mb-1">Trip to Manali</h3>
+<div class="flex items-center -space-x-2">
+<img class="w-8 h-8 rounded-full border-2 border-white object-cover" data-alt="professional male portrait in daylight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDe_ALcxHQfS1Rod9xdyI24qfvHoOqT-vG1tMdMfUZK4x-D9Z73JEk0mX22mgqW3FpTb-3pElBXpCSAv4uXlFJuW8IjJZ2p4fV1ewsGFME7uBZWPPy3EMjOAQQ_v0TGKErS3SppuUyuCiacGc1R0hEwu77v1jn0ioY4qMwKZYhXj9ZvISk-JtchS0JcGpOYgc3yTNKXAp7gs_sPHJtQtAfmhxx66j4FMSA6Oe81iWJfHDfDQMWpLxA7Y_khednrJLbfPFZItQjmiik"/>
+<img class="w-8 h-8 rounded-full border-2 border-white object-cover" data-alt="young woman with natural hair smiling" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAtsfMFpvDVgbNM8hKaRGYxtLXx0H5ru0AqxhDBZyq8-5M64ssqHeKmct1RdY7dN91U1aPKNGGHr617TeqyV-aDbVKbVZ6liOvSXjCLBwwZRu3i7vfetBEARhx0nJzXo3qdQeUSMYOpfwTHdP_a2wHlEmxZpwvTB8hf9WVvTn969ZW3Im-9x7TcTG_alRAgxYcUJ0YkjwRqOM0uIRW8ty0VrAtO_UFFl77mdJuTQ5BNxk-2C4jyirvtcdHTxKE0LctehZg59oC13X0"/>
+<div class="w-8 h-8 rounded-full border-2 border-white bg-surface-container-high flex items-center justify-center text-[10px] font-bold text-slate-600">+8</div>
+</div>
+</div>
+<div class="flex items-center gap-2 px-3 py-1 bg-surface-container-low rounded-full w-fit">
+<span class="material-symbols-outlined text-[16px]" data-icon="place">place</span>
+<span class="text-[11px] font-medium text-on-surface-variant">Himachal Pradesh</span>
+</div>
+</div>
+<div class="text-right flex flex-col items-end">
+<span class="text-[11px] font-bold text-slate-400 uppercase tracking-widest mb-1">You owe</span>
+<span class="font-headline font-black text-2xl text-error tracking-tight">-₹200</span>
+<span class="material-symbols-outlined text-slate-300 mt-2 group-hover:translate-x-1 transition-transform" data-icon="chevron_right">chevron_right</span>
+</div>
+</div>
+<!-- Group Card 3 (Empty State Suggestion) -->
+<div class="border-2 border-dashed border-outline-variant/30 squircle p-8 flex flex-col items-center justify-center text-center group cursor-pointer hover:border-primary/50 transition-colors">
+<div class="w-12 h-12 rounded-full bg-primary-container/10 flex items-center justify-center mb-3">
+<span class="material-symbols-outlined text-primary" data-icon="group_add">group_add</span>
+</div>
+<p class="font-bold text-slate-600">Start a new venture</p>
+<p class="text-xs text-slate-400 max-w-[180px] mt-1">Split expenses easily with friends on your next trip.</p>
+</div>
+</div>
+</div>
+</main>
+<!-- Contextual Floating Action Buttons -->
+<div class="fixed bottom-28 left-0 w-full px-6 flex gap-3 justify-center z-40 pointer-events-none">
+<button class="pointer-events-auto h-12 px-6 bg-slate-900 dark:bg-slate-100 text-white dark:text-slate-900 font-bold rounded-2xl flex items-center gap-2 shadow-xl hover:scale-105 transition-transform active:scale-95">
+<span class="material-symbols-outlined text-[20px]" data-icon="add">add</span>
+<span>Create Group</span>
+</button>
+<button class="pointer-events-auto h-12 px-6 bg-white dark:bg-slate-800 text-slate-900 dark:text-white font-bold rounded-2xl flex items-center gap-2 shadow-xl border border-slate-100 hover:scale-105 transition-transform active:scale-95">
+<span class="material-symbols-outlined text-[20px]" data-icon="qr_code_scanner">qr_code_scanner</span>
+<span>Join</span>
+</button>
+</div>
+<!-- Bottom Navigation Shell -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-6 pt-3 bg-white/70 dark:bg-slate-900/70 backdrop-blur-xl shadow-[0_-8px_32px_rgba(27,31,59,0.08)] z-50 rounded-t-3xl">
+<!-- Home (Active) -->
+<a class="flex flex-col items-center justify-center bg-indigo-50 dark:bg-indigo-900/30 text-indigo-700 dark:text-indigo-300 rounded-2xl px-5 py-2 transition-transform duration-200 active:scale-90" href="#">
+<span class="material-symbols-outlined" data-icon="home_app_logo" style="font-variation-settings: 'FILL' 1;">home_app_logo</span>
+<span class="font-['Inter'] font-medium text-[12px] mt-1">Home</span>
+</a>
+<!-- Activity -->
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-5 py-2 transition-transform duration-200 active:scale-90 hover:text-indigo-500 dark:hover:text-indigo-300" href="#">
+<span class="material-symbols-outlined" data-icon="receipt_long">receipt_long</span>
+<span class="font-['Inter'] font-medium text-[12px] mt-1">Activity</span>
+</a>
+<!-- Profile -->
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-5 py-2 transition-transform duration-200 active:scale-90 hover:text-indigo-500 dark:hover:text-indigo-300" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-['Inter'] font-medium text-[12px] mt-1">Profile</span>
+</a>
+</nav>
+</body></html>

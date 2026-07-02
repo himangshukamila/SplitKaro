@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary-container": "#4a55be",
+                        "on-secondary-fixed": "#151935",
+                        "inverse-primary": "#c3c0ff",
+                        "primary": "#3525cd",
+                        "surface-container-high": "#e7e8eb",
+                        "secondary-fixed-dim": "#c1c4e9",
+                        "secondary": "#595c7c",
+                        "on-tertiary-fixed-variant": "#2f3aa3",
+                        "on-error-container": "#93000a",
+                        "on-primary-container": "#dad7ff",
+                        "surface-container-lowest": "#ffffff",
+                        "background": "#f8f9fc",
+                        "surface-variant": "#e1e2e5",
+                        "surface-bright": "#f8f9fc",
+                        "on-tertiary-container": "#d7d8ff",
+                        "error": "#ba1a1a",
+                        "surface-container": "#edeef1",
+                        "primary-fixed": "#e2dfff",
+                        "on-error": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "primary-fixed-dim": "#c3c0ff",
+                        "secondary-fixed": "#dfe0ff",
+                        "primary-container": "#4f46e5",
+                        "on-background": "#191c1e",
+                        "error-container": "#ffdad6",
+                        "secondary-container": "#d8daff",
+                        "on-secondary-container": "#5b5f7e",
+                        "on-primary-fixed-variant": "#3323cc",
+                        "on-tertiary-fixed": "#000767",
+                        "outline": "#777587",
+                        "on-tertiary": "#ffffff",
+                        "inverse-surface": "#2e3133",
+                        "surface-tint": "#4d44e3",
+                        "tertiary-fixed-dim": "#bdc2ff",
+                        "on-secondary": "#ffffff",
+                        "inverse-on-surface": "#f0f1f4",
+                        "on-primary-fixed": "#0f0069",
+                        "outline-variant": "#c7c4d8",
+                        "on-surface": "#191c1e",
+                        "tertiary": "#313ba4",
+                        "on-surface-variant": "#464555",
+                        "tertiary-fixed": "#e0e0ff",
+                        "on-secondary-fixed-variant": "#414563",
+                        "surface-container-highest": "#e1e2e5",
+                        "surface-dim": "#d9dadd",
+                        "surface": "#f8f9fc",
+                        "surface-container-low": "#f2f3f6"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Inter"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface min-h-screen pb-24">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-white/80 dark:bg-slate-900/80 backdrop-blur-lg shadow-sm shadow-indigo-900/10 flex items-center justify-between px-6 h-16">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-2xl overflow-hidden bg-surface-container shadow-sm border border-outline-variant/20">
+<img alt="User profile avatar" class="w-full h-full object-cover" data-alt="Close up portrait of a young professional man with a friendly smile, clean lighting, studio background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAB-YCmAj0HxupluXKtYf6RwdBNq7UenPCR89kw88A4Z1kgv-oK81tjRQ_bmWzzj-ddbj6qUhEm3fuqFWv8tirgMdrr9f1eBN3MoFp-CRxxfGmgY2caby_5rwOeuegA34OO0uzNj05NK3hHfnCzfbQq4fOnA8SyIY0yDtuoSGhBvbwhszITjNb9Er6zSo1yVWM9wF5F7KHbYuj2hwLZp1onEe01Jc1p8uEOPppgUbEyZmM1QQGAjqEOojgtZYB88WHxJ8KlFtiucYw"/>
+</div>
+<span class="font-sans text-lg font-bold tracking-tight text-slate-900 dark:text-white">SplitKaro</span>
+</div>
+<button class="text-slate-500 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 transition-all active:scale-95 p-2 rounded-full">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+</button>
+</header>
+<!-- Main Content Canvas -->
+<main class="pt-24 px-6 max-w-2xl mx-auto">
+<div class="flex justify-between items-end mb-8">
+<h1 class="text-3xl font-extrabold tracking-tight text-on-surface">Activity</h1>
+<button class="text-primary-container font-semibold text-sm hover:underline transition-all">Mark all read</button>
+</div>
+<!-- Activity Feed -->
+<div class="space-y-6">
+<!-- Activity Item: Unread -->
+<div class="relative bg-surface-container-lowest rounded-xl p-5 border-l-4 border-primary-container shadow-sm transition-all active:scale-[0.98]">
+<div class="flex gap-4">
+<div class="relative">
+<div class="w-12 h-12 rounded-2xl overflow-hidden bg-surface-container-low">
+<img alt="Rohan" class="w-full h-full object-cover" data-alt="Young Indian man with modern hairstyle in casual polo shirt, soft outdoor morning light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAxkO0kLerZkZklj3FXlatl7qyEGoD67PV9zV-J_n-jEEQjDQs2h9ZCf-WkV5xLB96mMRY5G-aHJWssWwJVts5Ih8wuYLv12NQ6owZCIdsOJx_qfeurV9wetTDlZmPiSRX61dE4g4Dt2bVDnEcHbN8mN3rfo62npo_BBJYVg-uSgG9zCAIBvnDuy5wtFSbxHD3EkubVBI-xWYRqEBUlFwH4Fge9O--YfzoOHCC6LrF81E2WfyvMlfCxfKqGIup6VuVoiqQ4PK5WvdI"/>
+</div>
+<div class="absolute -bottom-1 -right-1 bg-primary text-white w-6 h-6 rounded-full flex items-center justify-center border-2 border-surface-container-lowest scale-90">
+<span class="material-symbols-outlined text-[14px]" data-icon="restaurant" style="font-variation-settings: 'FILL' 1;">restaurant</span>
+</div>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start mb-1">
+<p class="text-on-surface font-medium leading-snug">
+<span class="font-bold">Rohan</span> added ₹500 for <span class="font-semibold text-secondary">Dinner</span>
+</p>
+</div>
+<p class="text-secondary text-xs font-medium">2 mins ago</p>
+</div>
+</div>
+</div>
+<!-- Activity Item: Unread -->
+<div class="relative bg-surface-container-lowest rounded-xl p-5 border-l-4 border-primary-container shadow-sm transition-all active:scale-[0.98]">
+<div class="flex gap-4">
+<div class="relative">
+<div class="w-12 h-12 rounded-2xl overflow-hidden bg-surface-container-low">
+<img alt="Sneha" class="w-full h-full object-cover" data-alt="Professional woman with spectacles smiling, bright urban office setting in background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBq4eysmAR6IYd7vXuum7EaJ65wEfLHOmvvfzGSofxno63ZOmn4-VS4eGEt6lW28XNvLcunuNNvfO3utD9KSlniglVoviqsYkUIstfOvMI96SbAaU8fEai_KwOjwD36uXuLR6WnrHSSXynHUYn4HqY4swT9Q5MyrcNOQlNFKDEgEpU5YsJue0n8ZTfPwOGQBiUuH9QtHwyyK_c85JK0C8w36rvyGYHO3UavTqGj9NAnll19CMdUd7RdOUrA8FIM6Th4HFD2wrRyeJg"/>
+</div>
+<div class="absolute -bottom-1 -right-1 bg-tertiary text-white w-6 h-6 rounded-full flex items-center justify-center border-2 border-surface-container-lowest scale-90">
+<span class="material-symbols-outlined text-[14px]" data-icon="receipt_long" style="font-variation-settings: 'FILL' 1;">receipt_long</span>
+</div>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start mb-1">
+<p class="text-on-surface font-medium leading-snug">
+<span class="font-bold">Sneha</span> submitted payment proof
+                            </p>
+</div>
+<p class="text-secondary text-xs font-medium">1 hour ago</p>
+</div>
+</div>
+</div>
+<!-- Activity Item: Read -->
+<div class="relative bg-surface-container-low rounded-xl p-5 border-l-4 border-transparent transition-all active:scale-[0.98]">
+<div class="flex gap-4 opacity-80">
+<div class="relative">
+<div class="w-12 h-12 rounded-2xl overflow-hidden bg-surface-container">
+<img alt="Amit" class="w-full h-full object-cover" data-alt="Confident man with neat beard, natural lighting, minimalistic background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAVCIFhjzZk7ygFy09tVM8-T3pTvflzgbV3qurACdwIYa0knzTHYFfLH1DPMJq-wjXV9sBxrdRJc7ndmDSN0yQ5277fEfNI-pKqKhRutxiEBiYqh-c6iJykxZemj5S7lxC1Bu_Z0iLZ3e9g5_zMyDcM_5ADz97xNRIbK5sua51yoe-xwP2h1hspb55m0oUY4TTnMBhVmfEPWS-g06UpMSLIFyOzEzCBELH-AKZn0vtupq0wTz9_xw1ebmLj-SF8UAyKuSZPAZcjY88"/>
+</div>
+<div class="absolute -bottom-1 -right-1 bg-green-600 text-white w-6 h-6 rounded-full flex items-center justify-center border-2 border-surface-container scale-90">
+<span class="material-symbols-outlined text-[14px]" data-icon="check_circle" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start mb-1">
+<p class="text-on-surface font-medium leading-snug">
+<span class="font-bold">Amit</span> confirmed your payment
+                            </p>
+</div>
+<p class="text-secondary text-xs font-medium">3 hours ago</p>
+</div>
+</div>
+</div>
+<!-- Activity Item: Read (Asymmetric variant) -->
+<div class="relative bg-surface-container-lowest rounded-xl p-5 border-l-4 border-transparent shadow-sm transition-all active:scale-[0.98]">
+<div class="flex gap-4">
+<div class="relative">
+<div class="w-12 h-12 rounded-2xl bg-indigo-100 flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined text-2xl" data-icon="group_add">group_add</span>
+</div>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start mb-1">
+<p class="text-on-surface font-medium leading-snug">
+<span class="font-bold text-primary-container">System</span> added <span class="font-bold">Priya</span> to the <span class="font-semibold">Goa Trip 2024</span> group
+                            </p>
+</div>
+<p class="text-secondary text-xs font-medium">Yesterday</p>
+</div>
+</div>
+</div>
+<!-- Activity Item: Read -->
+<div class="relative bg-surface-container-low rounded-xl p-5 border-l-4 border-transparent transition-all opacity-70">
+<div class="flex gap-4">
+<div class="relative">
+<div class="w-12 h-12 rounded-2xl overflow-hidden bg-surface-container">
+<img alt="Kira" class="w-full h-full object-cover" data-alt="Young woman with thoughtful expression, soft indoor lighting, artistic focus" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBuhmq9myR2DoVJ5dbCAoYF64Rq4c-Z-dfOmV_ymjR2bj2oQqWflU8h0bM1yhDUZWjlN10JIApYuoqdW7LfL3K9Zbm9RDrf_tRBied3wcdIBDSTnCtITVfIXh17s59oJrMJJk8W9EJQHzRQbRpHZlr_Og4bN9SJ_EWh6oR-gWKGdYsl6tBFt3L5fZYSFwm-aGJtOojEVpOTLIQg2kC4FGhPTILz9aeM3o8ROih-gnolByUV0-xTb-53RRLc8C6EPopgoqMdz79KjXM"/>
+</div>
+<div class="absolute -bottom-1 -right-1 bg-secondary text-white w-6 h-6 rounded-full flex items-center justify-center border-2 border-surface-container scale-90">
+<span class="material-symbols-outlined text-[14px]" data-icon="edit" style="font-variation-settings: 'FILL' 1;">edit</span>
+</div>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start mb-1">
+<p class="text-on-surface font-medium leading-snug">
+<span class="font-bold">Kira</span> edited the "Uber Home" expense
+                            </p>
+</div>
+<p class="text-secondary text-xs font-medium">Yesterday</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Decorative Spacer for long lists -->
+<div class="h-12 flex items-center justify-center mt-8">
+<div class="w-1.5 h-1.5 rounded-full bg-outline-variant/30 mx-1"></div>
+<div class="w-1.5 h-1.5 rounded-full bg-outline-variant/30 mx-1"></div>
+<div class="w-1.5 h-1.5 rounded-full bg-outline-variant/30 mx-1"></div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full z-50 bg-white dark:bg-slate-900 rounded-t-2xl shadow-[0_-4px_20px_rgba(27,31,59,0.12)] flex justify-around items-center h-20 px-4 pb-2">
+<!-- Groups -->
+<div class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-3 py-1.5 hover:text-indigo-500 transition-all cursor-pointer">
+<span class="material-symbols-outlined mb-1" data-icon="group">group</span>
+<span class="text-[11px] font-semibold tracking-wide">Groups</span>
+</div>
+<!-- Activity (ACTIVE) -->
+<div class="flex flex-col items-center justify-center bg-indigo-50 dark:bg-indigo-900/30 text-indigo-700 dark:text-indigo-300 rounded-xl px-3 py-1.5 scale-110 duration-300 ease-out cursor-pointer">
+<span class="material-symbols-outlined mb-1" data-icon="notifications" style="font-variation-settings: 'FILL' 1;">notifications</span>
+<span class="text-[11px] font-semibold tracking-wide">Activity</span>
+</div>
+<!-- Friends -->
+<div class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-3 py-1.5 hover:text-indigo-500 transition-all cursor-pointer">
+<span class="material-symbols-outlined mb-1" data-icon="person_search">person_search</span>
+<span class="text-[11px] font-semibold tracking-wide">Friends</span>
+</div>
+<!-- Profile -->
+<div class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-3 py-1.5 hover:text-indigo-500 transition-all cursor-pointer">
+<span class="material-symbols-outlined mb-1" data-icon="account_circle">account_circle</span>
+<span class="text-[11px] font-semibold tracking-wide">Profile</span>
+</div>
+</nav>
+</body></html>

@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>SplitKaro - Expense Added</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary-fixed": "#e2dfff",
+                    "tertiary-fixed-dim": "#bdc2ff",
+                    "on-surface-variant": "#464555",
+                    "surface-bright": "#f8f9fc",
+                    "surface-tint": "#4d44e3",
+                    "outline-variant": "#c7c4d8",
+                    "on-background": "#191c1e",
+                    "on-secondary-fixed": "#151935",
+                    "on-primary-fixed-variant": "#3323cc",
+                    "error": "#ba1a1a",
+                    "tertiary-fixed": "#e0e0ff",
+                    "outline": "#777587",
+                    "on-error": "#ffffff",
+                    "inverse-surface": "#2e3133",
+                    "surface": "#f8f9fc",
+                    "error-container": "#ffdad6",
+                    "primary": "#3525cd",
+                    "tertiary-container": "#4a55be",
+                    "on-secondary-fixed-variant": "#414563",
+                    "surface-container": "#edeef1",
+                    "on-surface": "#191c1e",
+                    "surface-container-highest": "#e1e2e5",
+                    "on-primary-fixed": "#0f0069",
+                    "background": "#f8f9fc",
+                    "on-tertiary-container": "#d7d8ff",
+                    "on-tertiary": "#ffffff",
+                    "on-secondary": "#ffffff",
+                    "on-tertiary-fixed": "#000767",
+                    "surface-container-low": "#f2f3f6",
+                    "secondary-fixed": "#dfe0ff",
+                    "secondary-fixed-dim": "#c1c4e9",
+                    "surface-dim": "#d9dadd",
+                    "surface-container-high": "#e7e8eb",
+                    "secondary-container": "#d8daff",
+                    "on-error-container": "#93000a",
+                    "inverse-primary": "#c3c0ff",
+                    "primary-container": "#4f46e5",
+                    "on-primary-container": "#dad7ff",
+                    "success-vibrant": "#10b981"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Inter"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .squircle {
+            border-radius: 16px;
+        }
+        .backdrop-blur-ultra {
+            backdrop-filter: blur(24px);
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface">
+<!-- Transaction Context (Background Canvas) -->
+<main class="min-h-screen px-6 pt-24 pb-32">
+<header class="mb-8">
+<h1 class="text-headline-md font-extrabold tracking-tight text-on-surface">Weekend Getaway</h1>
+<p class="text-on-surface-variant text-sm mt-1">Shared trip with 4 others</p>
+</header>
+<!-- Ghost List of Previous Transactions to provide context -->
+<div class="space-y-4 opacity-30">
+<div class="bg-surface-container-lowest p-5 squircle flex justify-between items-center">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 bg-surface-container-high squircle flex items-center justify-center text-on-surface-variant">
+<span class="material-symbols-outlined">directions_car</span>
+</div>
+<div>
+<h3 class="font-bold text-on-surface">Gas Refill</h3>
+<p class="text-xs text-on-surface-variant">Paid by Rahul</p>
+</div>
+</div>
+<div class="text-right">
+<p class="text-on-surface font-bold text-lg">₹1,240</p>
+<p class="text-[10px] text-on-surface-variant uppercase tracking-widest">Shared</p>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-5 squircle flex justify-between items-center">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 bg-surface-container-high squircle flex items-center justify-center text-on-surface-variant">
+<span class="material-symbols-outlined">restaurant</span>
+</div>
+<div>
+<h3 class="font-bold text-on-surface">Lunch at Highway</h3>
+<p class="text-xs text-on-surface-variant">Paid by You</p>
+</div>
+</div>
+<div class="text-right">
+<p class="text-on-surface font-bold text-lg">₹3,450</p>
+<p class="text-[10px] text-on-surface-variant uppercase tracking-widest">Equally</p>
+</div>
+</div>
+</div>
+</main>
+<!-- SUCCESS OVERLAY (THE TASK) -->
+<!-- Full-screen backdrop for the satisfying success feeling -->
+<div class="fixed inset-0 z-[100] flex items-center justify-center bg-surface-container-lowest/70 backdrop-blur-ultra cursor-pointer">
+<div class="max-w-xs w-full mx-6 flex flex-col items-center">
+<!-- Animated Success Icon Container -->
+<div class="relative mb-8">
+<!-- Soft ambient glow -->
+<div class="absolute inset-0 bg-success-vibrant/20 blur-3xl rounded-full scale-150"></div>
+<!-- The Checkmark Circle -->
+<div class="relative w-24 h-24 bg-success-vibrant text-white rounded-full flex items-center justify-center shadow-[0_8px_32px_rgba(16,185,129,0.3)] transform transition-transform hover:scale-110 active:scale-95">
+<span class="material-symbols-outlined !text-5xl" style="font-variation-settings: 'wght' 600;">check</span>
+</div>
+</div>
+<!-- Content Hierarchy -->
+<div class="text-center mb-10">
+<h2 class="text-headline-sm font-black text-on-surface tracking-tight mb-2">Expense Added!</h2>
+<p class="text-body-md text-on-surface-variant leading-relaxed px-4">
+                    Notification sent to <span class="font-bold text-primary">4 members</span> in Goa Trip 2024
+                </p>
+</div>
+<!-- Summary Card (The "Split" Card) -->
+<div class="w-full bg-surface-container-lowest border border-outline-variant/20 p-6 squircle shadow-[0_4px_24px_rgba(0,0,0,0.04)]">
+<div class="flex justify-between items-start mb-6">
+<div>
+<p class="text-[10px] font-bold text-on-surface-variant uppercase tracking-widest mb-1">Description</p>
+<h4 class="text-title-md font-bold text-on-surface leading-tight">Dinner at Thalassa</h4>
+</div>
+<div class="text-right">
+<p class="text-[10px] font-bold text-on-surface-variant uppercase tracking-widest mb-1">Total</p>
+<p class="text-title-lg font-black text-on-surface">
+<span class="text-secondary font-medium mr-0.5">₹</span>8,420
+                        </p>
+</div>
+</div>
+<div class="space-y-4">
+<p class="text-[10px] font-bold text-on-surface-variant uppercase tracking-widest">Settlement Split</p>
+<!-- Asymmetric Split Layout -->
+<div class="flex items-center justify-between">
+<div class="flex -space-x-2">
+<div class="w-8 h-8 rounded-xl bg-primary-container flex items-center justify-center border-2 border-white">
+<span class="text-[10px] font-bold text-white">JD</span>
+</div>
+<div class="w-8 h-8 rounded-xl bg-tertiary-container flex items-center justify-center border-2 border-white">
+<span class="text-[10px] font-bold text-white">AS</span>
+</div>
+<div class="w-8 h-8 rounded-xl bg-secondary-container flex items-center justify-center border-2 border-white">
+<span class="text-[10px] font-bold text-white">RK</span>
+</div>
+<div class="w-8 h-8 rounded-xl bg-surface-container-high flex items-center justify-center border-2 border-white">
+<span class="text-[10px] font-bold text-on-surface-variant">+2</span>
+</div>
+</div>
+<div class="text-right">
+<p class="text-xs text-on-surface-variant mb-0.5">Your share</p>
+<p class="text-title-md font-bold text-primary">₹1,684</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Dismiss Hint -->
+<p class="mt-12 text-[11px] font-medium text-on-surface-variant tracking-wider uppercase opacity-40">Tap anywhere to dismiss</p>
+</div>
+</div>
+<!-- Background Components for visual completeness -->
+<nav class="fixed top-0 w-full z-50 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md flex items-center justify-between px-6 h-16 w-full shadow-sm shadow-indigo-900/5 transition-opacity duration-200">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-indigo-600">menu</span>
+<span class="text-xl font-black text-slate-900 dark:text-white font-inter tracking-tight">SplitKaro</span>
+</div>
+<div class="w-8 h-8 rounded-full bg-surface-container-high overflow-hidden">
+<img alt="User Profile" class="w-full h-full object-cover" data-alt="Close-up portrait of a young professional smiling against a clean neutral background with soft studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDxTOUwYQTLNusi4ldz16fILQWx19jNtYDt5Q9iPTZrny8z2lqtYyh08y0CWp2DxQRokkTVJf5EcerhWTp51Ks5iwRLRQ2KMtXrZpm3j1tJvyw6B9fKQs1n_4EAEfGSWTEjbbqnz-fub2A0WE07kwLH-6VuKTRyMzSazLUo-xBb51QTTIvPpoeed5ynNtc_RbzqUg4MxeSSfnvJVy2JU0s4m0S7qOmC-C8R_hVoSTZpg0bzVFyAfCejNWWXPZ4AFT9wjSzX0M_qDlg"/>
+</div>
+</nav>
+<nav class="fixed bottom-0 w-full z-50 rounded-t-3xl bg-white dark:bg-slate-900 shadow-[0_-4px_24px_rgba(27,31,59,0.08)] flex justify-around items-center h-20 px-4 pb-4">
+<div class="flex flex-col items-center justify-center bg-indigo-50 dark:bg-indigo-900/30 text-indigo-700 dark:text-indigo-300 rounded-xl px-4 py-1 active:scale-90 transition-transform">
+<span class="material-symbols-outlined">receipt_long</span>
+<span class="font-inter text-[11px] font-semibold">Activity</span>
+</div>
+<div class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-4 py-1 hover:text-indigo-500 active:scale-90 transition-transform">
+<span class="material-symbols-outlined">group</span>
+<span class="font-inter text-[11px] font-semibold">Groups</span>
+</div>
+<div class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-4 py-1 hover:text-indigo-500 active:scale-90 transition-transform">
+<span class="material-symbols-outlined">person_outline</span>
+<span class="font-inter text-[11px] font-semibold">Friends</span>
+</div>
+<div class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-4 py-1 hover:text-indigo-500 active:scale-90 transition-transform">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-inter text-[11px] font-semibold">Account</span>
+</div>
+</nav>
+</body></html>
